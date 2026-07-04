@@ -1,0 +1,13 @@
+@import 'remixicon/fonts/remixicon.css';
+@import 'tailwindcss';
+
+:root{
+    --primary:#2874f0;
+    --secondry:white;
+    --danger:red;
+    --success:green;
+}
+
+body{
+    background-color: #f0f2f5;
+}
